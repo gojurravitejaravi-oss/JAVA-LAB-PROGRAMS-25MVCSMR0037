@@ -18,9 +18,9 @@ class Employee{
 }
 public class EmployeeDemo {
     public static void main(String[] args) {
-        Employee e1=new Employee(1,"teja",90000);
-        Employee e2=new Employee(2,"venkat",568494);
-        Employee e3=new Employee(3,"vishnu",3654623);
+        Employee e1=new Employee(1,"raviteja",90000);
+        Employee e2=new Employee(2,"sandeep",568494);
+        Employee e3=new Employee(3,"kishor",3654623);
 
         e1.display();
         e2.display();
